@@ -130,9 +130,6 @@ export default function Home() {
             <h2 className="text-3xl font-bold tracking-tight text-foreground">
               Advanced Features
             </h2>
-            <p className="mt-2 text-lg text-muted-foreground">
-              Advanced content coming soon!
-            </p>
             <div className="mt-6">
               <Link href="/advanced">
                 <Button>
