@@ -2,6 +2,7 @@
   "/_not-found/page": "app/_not-found/page.js",
   "/advanced/page": "app/advanced/page.js",
   "/dashboard/page": "app/dashboard/page.js",
+  "/doctor/page": "app/doctor/page.js",
   "/favicon.ico/route": "app/favicon.ico/route.js",
   "/page": "app/page.js"
 }
