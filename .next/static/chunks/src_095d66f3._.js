@@ -202,7 +202,7 @@ const TabsList = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d
         ...props
     }, void 0, false, {
         fileName: "[project]/src/components/ui/tabs.tsx",
-        lineNumber: 14,
+        lineNumber: 15,
         columnNumber: 3
     }, this));
 _c1 = TabsList;
@@ -213,7 +213,7 @@ const TabsTrigger = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project
         ...props
     }, void 0, false, {
         fileName: "[project]/src/components/ui/tabs.tsx",
-        lineNumber: 29,
+        lineNumber: 30,
         columnNumber: 3
     }, this));
 _c3 = TabsTrigger;
@@ -224,7 +224,7 @@ const TabsContent = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project
         ...props
     }, void 0, false, {
         fileName: "[project]/src/components/ui/tabs.tsx",
-        lineNumber: 44,
+        lineNumber: 45,
         columnNumber: 3
     }, this));
 _c5 = TabsContent;
