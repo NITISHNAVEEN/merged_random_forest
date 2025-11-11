@@ -127,10 +127,7 @@ export default function Home() {
         </TabsContent>
         <TabsContent value="advanced">
           <div className="text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-foreground">
-              Advanced Features
-            </h2>
-            <div className="mt-6">
+             <div className="mt-6">
               <Link href="/advanced">
                 <Button>
                   Go to Advanced Page

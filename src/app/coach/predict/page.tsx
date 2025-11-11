@@ -311,13 +311,13 @@ export default function PredictPage() {
 
   return (
     <div className="flex flex-col min-h-screen bg-background">
-      <header className="sticky top-0 z-30 flex items-center h-16 px-4 border-b bg-header-background/80 backdrop-blur-sm" style={{ backgroundColor: '#FF0000' }}>
+      <header className="sticky top-0 z-30 flex items-center h-16 px-4 border-b bg-background/80 backdrop-blur-sm">
         <Link href="/coach">
           <Button variant="ghost" size="icon">
-            <ArrowLeft className="w-5 h-5 text-white" />
+            <ArrowLeft className="w-5 h-5" />
           </Button>
         </Link>
-        <h1 className="ml-4 text-xl font-semibold text-white">Tennis Day Prediction</h1>
+        <h1 className="ml-4 text-xl font-semibold">Tennis Day Prediction</h1>
       </header>
       <main className="flex-1 p-4 md:p-6 flex flex-col items-center">
         <div className="w-full max-w-4xl mx-auto">
