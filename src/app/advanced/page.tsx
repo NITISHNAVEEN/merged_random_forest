@@ -18,9 +18,6 @@ export default function AdvancedPage() {
       </header>
       <main className="flex-1 flex items-center justify-center">
         <div className="text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-foreground">
-            Advanced Content Coming Soon!
-          </h2>
           <p className="mt-4 text-lg text-muted-foreground">
             We're working on something great. Please check back later.
           </p>
