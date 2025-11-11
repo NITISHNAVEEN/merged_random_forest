@@ -30,19 +30,19 @@ export default function Home() {
   const roles = [
     {
       name: 'Doctor',
-      description: 'Provide medical advice and support.',
+      description: 'Doctors can predict heart attack risk using random forest rather than considering complex numerous features.',
       href: '/doctor',
       image: placeholderImages.doctor,
     },
     {
       name: 'Sports Coach',
-      description: 'Plans and guides players',
+      description: 'Coach can decide a good day to play tennis without worrying about the factors which influence play.',
       href: '/coach',
       image: placeholderImages.sports_coach,
     },
     {
       name: 'Computer Seller',
-      description: 'Sell computers and accessories.',
+      description: 'Computer seller can predict whether the customer will buy a computer or not.',
       href: '/seller',
       image: placeholderImages.computer_seller,
     },
@@ -63,58 +63,12 @@ export default function Home() {
         </p>
       </div>
 
-      <Card className="w-full max-w-5xl mb-12 shadow-lg border-primary/20">
-        <CardHeader>
-          <CardTitle className="flex items-center gap-2 text-2xl">
-            <Zap className="w-6 h-6 text-primary" />
-            Real-World Applications
-          </CardTitle>
-          <CardDescription>
-            See how different professionals can benefit from this powerful
-            algorithm.
-          </CardDescription>
-        </CardHeader>
-        <CardContent className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
-          <div className="flex flex-col items-center space-y-2 p-4 rounded-lg bg-card">
-            <div className="p-3 rounded-full bg-primary/10">
-              <Stethoscope className="w-8 h-8 text-primary" />
-            </div>
-            <h3 className="font-semibold">For Doctors</h3>
-            <p className="text-sm text-muted-foreground">
-              Predict heart attack risk using random forest rather than
-              considering complex numerous features.
-            </p>
-          </div>
-          <div className="flex flex-col items-center space-y-2 p-4 rounded-lg bg-card">
-            <div className="p-3 rounded-full bg-primary/10">
-              <Dumbbell className="w-8 h-8 text-primary" />
-            </div>
-            <h3 className="font-semibold">For Coaches</h3>
-            <p className="text-sm text-muted-foreground">
-              Decide a good day to play tennis without worrying about the
-              factors which influence play.
-            </p>
-          </div>
-          <div className="flex flex-col items-center space-y-2 p-4 rounded-lg bg-card">
-            <div className="p-3 rounded-full bg-primary/10">
-              <Computer className="w-8 h-8 text-primary" />
-            </div>
-            <h3 className="font-semibold">For Sellers</h3>
-            <p className="text-sm text-muted-foreground">
-              Predict whether the customer will buy a computer or not.
-            </p>
-          </div>
-        </CardContent>
-      </Card>
-
-      <Separator className="my-4" />
-
       <div className="text-center mb-12">
         <h2 className="text-3xl font-bold tracking-tight text-foreground">
           Choose Your Role
         </h2>
         <p className="mt-2 text-lg text-muted-foreground">
-          Select a persona to interact with the application.
+          Select a persona to see how different professionals can benefit from this powerful algorithm.
         </p>
       </div>
 
