@@ -11,6 +11,7 @@ import {
   ShieldCheck,
   BarChart,
   Users,
+  ArrowRight,
 } from 'lucide-react';
 
 import {
@@ -132,6 +133,14 @@ export default function Home() {
             <p className="mt-2 text-lg text-muted-foreground">
               Advanced content coming soon!
             </p>
+            <div className="mt-6">
+              <Link href="/advanced">
+                <Button>
+                  Go to Advanced Page
+                  <ArrowRight className="w-4 h-4 ml-2" />
+                </Button>
+              </Link>
+            </div>
           </div>
         </TabsContent>
       </Tabs>
